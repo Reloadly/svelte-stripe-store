@@ -1,4 +1,4 @@
-<script>
+<script lang="ts">
 import { Stretch } from 'svelte-loading-spinners'
 
 let product = {
